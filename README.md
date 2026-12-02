@@ -1,11 +1,16 @@
-```
+## Go Module Proxy Settings
+
+Use the following command to set the Go module proxy:
+
+```bash
 go env -w GOPROXY=https://goproxy.cn,direct
 ```
 
-Alternatives:
+### Alternative Proxies
 
+If you need a different proxy, choose one of the following:
 
-https://proxy.golang.org (the official default)
-https://goproxy.io
-https://mirrors.aliyun.com/goproxy/
-https://goproxy.baidu.com (it’s a mirror, so confirm it’s still up)
+1. `https://proxy.golang.org` (the official default)
+2. `https://goproxy.io`
+3. `https://mirrors.aliyun.com/goproxy/`
+4. `https://goproxy.baidu.com` (this is a mirror, so confirm it is still available before relying on it)
